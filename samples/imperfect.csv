@@ -1,0 +1,903 @@
+Student ID,Name,Department,Class,Section,Subject,Period,Marks,Maximum,Attendance
+0001,Learner 01,General Studies,Year 1,A,Algebra,Quiz 1,1,100,70
+0002,Learner 02,General Studies,Year 1,A,Algebra,Quiz 1,,100,97
+0003,Learner 03,General Studies,Year 1,A,Algebra,Quiz 1,absent,100,88
+0004,Learner 04,General Studies,Year 1,A,Algebra,Quiz 1,78,100,117
+0005,Learner 05,General Studies,Year 1,A,Algebra,Quiz 1,105,100,94
+0006,Learner 06,General Studies,Year 1,A,Algebra,Quiz 1,88,100,
+0007,Learner 07,General Studies,Year 1,A,Algebra,Quiz 1,74,100,92
+0008,Learner 08,General Studies,Year 1,A,Algebra,Quiz 1,78,100,74
+0009,Learner 09,General Studies,Year 1,A,Algebra,Quiz 1,53,100,70
+0010,Learner 10,General Studies,Year 1,A,Algebra,Quiz 1,76,100,69
+0011,Learner 11,General Studies,Year 1,A,Algebra,Quiz 1,84,100,83
+0012,Learner 12,General Studies,Year 1,A,Algebra,Quiz 1,73,100,92
+0013,Learner 13,General Studies,Year 1,A,Algebra,Quiz 1,87,100,88
+0014,Learner 14,General Studies,Year 1,A,Algebra,Quiz 1,90,100,67
+0015,Learner 15,General Studies,Year 1,A,Algebra,Quiz 1,83,100,78
+0016,Learner 16,General Studies,Year 1,A,Algebra,Quiz 1,82,100,91
+0017,Learner 17,General Studies,Year 1,A,Algebra,Quiz 1,54,100,65
+0018,Learner 18,General Studies,Year 1,A,Algebra,Quiz 1,50,100,97
+0019,Learner 19,General Studies,Year 1,A,Algebra,Quiz 1,73,100,69
+0020,Learner 20,General Studies,Year 1,A,Algebra,Quiz 1,95,100,79
+0021,Learner 21,General Studies,Year 1,A,Algebra,Quiz 1,51,100,85
+0022,Learner 22,General Studies,Year 1,A,Algebra,Quiz 1,72,100,98
+0023,Learner 23,General Studies,Year 1,A,Algebra,Quiz 1,60,100,66
+0024,Learner 24,General Studies,Year 1,A,Algebra,Quiz 1,50,100,78
+0025,Learner 25,General Studies,Year 1,A,Algebra,Quiz 1,69,100,79
+0026,Learner 26,General Studies,Year 1,A,Algebra,Quiz 1,82,100,84
+0027,Learner 27,General Studies,Year 1,A,Algebra,Quiz 1,89,100,67
+0028,Learner 28,General Studies,Year 1,A,Algebra,Quiz 1,68,100,82
+0029,Learner 29,General Studies,Year 1,A,Algebra,Quiz 1,95,100,78
+0030,Learner 30,General Studies,Year 1,A,Algebra,Quiz 1,80,100,74
+0031,Learner 31,General Studies,Year 1,B,Algebra,Quiz 1,63,100,82
+0032,Learner 32,General Studies,Year 1,B,Algebra,Quiz 1,89,100,68
+0033,Learner 33,General Studies,Year 1,B,Algebra,Quiz 1,78,100,93
+0034,Learner 34,General Studies,Year 1,B,Algebra,Quiz 1,56,100,100
+0035,Learner 35,General Studies,Year 1,B,Algebra,Quiz 1,91,100,65
+0036,Learner 36,General Studies,Year 1,B,Algebra,Quiz 1,67,100,80
+0037,Learner 37,General Studies,Year 1,B,Algebra,Quiz 1,55,100,93
+0038,Learner 38,General Studies,Year 1,B,Algebra,Quiz 1,91,100,73
+0039,Learner 39,General Studies,Year 1,B,Algebra,Quiz 1,71,100,87
+0040,Learner 40,General Studies,Year 1,B,Algebra,Quiz 1,51,100,71
+0041,Learner 41,General Studies,Year 1,B,Algebra,Quiz 1,59,100,69
+0042,Learner 42,General Studies,Year 1,B,Algebra,Quiz 1,86,100,75
+0043,Learner 43,General Studies,Year 1,B,Algebra,Quiz 1,90,100,97
+0044,Learner 44,General Studies,Year 1,B,Algebra,Quiz 1,92,100,80
+0045,Learner 45,General Studies,Year 1,B,Algebra,Quiz 1,83,100,83
+0046,Learner 46,General Studies,Year 1,B,Algebra,Quiz 1,80,100,66
+0047,Learner 47,General Studies,Year 1,B,Algebra,Quiz 1,86,100,76
+0048,Learner 48,General Studies,Year 1,B,Algebra,Quiz 1,84,100,83
+0049,Learner 49,General Studies,Year 1,B,Algebra,Quiz 1,58,100,78
+0050,Learner 50,General Studies,Year 1,B,Algebra,Quiz 1,57,100,75
+0051,Learner 51,General Studies,Year 1,B,Algebra,Quiz 1,77,100,98
+0052,Learner 52,General Studies,Year 1,B,Algebra,Quiz 1,84,100,65
+0053,Learner 53,General Studies,Year 1,B,Algebra,Quiz 1,72,100,82
+0054,Learner 54,General Studies,Year 1,B,Algebra,Quiz 1,54,100,68
+0055,Learner 55,General Studies,Year 1,B,Algebra,Quiz 1,64,100,75
+0056,Learner 56,General Studies,Year 1,B,Algebra,Quiz 1,75,100,93
+0057,Learner 57,General Studies,Year 1,B,Algebra,Quiz 1,70,100,69
+0058,Learner 58,General Studies,Year 1,B,Algebra,Quiz 1,62,100,70
+0059,Learner 59,General Studies,Year 1,B,Algebra,Quiz 1,69,100,67
+0060,Learner 60,General Studies,Year 1,B,Algebra,Quiz 1,63,100,80
+0001,Learner 01,General Studies,Year 1,A,Botany,Quiz 1,95,100,93
+0002,Learner 02,General Studies,Year 1,A,Botany,Quiz 1,86,100,96
+0003,Learner 03,General Studies,Year 1,A,Botany,Quiz 1,72,100,100
+0004,Learner 04,General Studies,Year 1,A,Botany,Quiz 1,67,100,67
+0005,Learner 05,General Studies,Year 1,A,Botany,Quiz 1,84,100,77
+0006,Learner 06,General Studies,Year 1,A,Botany,Quiz 1,69,100,65
+0007,Learner 07,General Studies,Year 1,A,Botany,Quiz 1,67,100,97
+0008,Learner 08,General Studies,Year 1,A,Botany,Quiz 1,51,100,81
+0009,Learner 09,General Studies,Year 1,A,Botany,Quiz 1,87,100,93
+0010,Learner 10,General Studies,Year 1,A,Botany,Quiz 1,64,100,86
+0011,Learner 11,General Studies,Year 1,A,Botany,Quiz 1,89,100,87
+0012,Learner 12,General Studies,Year 1,A,Botany,Quiz 1,63,100,88
+0013,Learner 13,General Studies,Year 1,A,Botany,Quiz 1,57,100,88
+0014,Learner 14,General Studies,Year 1,A,Botany,Quiz 1,81,100,69
+0015,Learner 15,General Studies,Year 1,A,Botany,Quiz 1,78,100,100
+0016,Learner 16,General Studies,Year 1,A,Botany,Quiz 1,60,100,70
+0017,Learner 17,General Studies,Year 1,A,Botany,Quiz 1,68,100,85
+0018,Learner 18,General Studies,Year 1,A,Botany,Quiz 1,52,100,96
+0019,Learner 19,General Studies,Year 1,A,Botany,Quiz 1,59,100,67
+0020,Learner 20,General Studies,Year 1,A,Botany,Quiz 1,70,100,94
+0021,Learner 21,General Studies,Year 1,A,Botany,Quiz 1,88,100,70
+0022,Learner 22,General Studies,Year 1,A,Botany,Quiz 1,81,100,76
+0023,Learner 23,General Studies,Year 1,A,Botany,Quiz 1,59,100,88
+0024,Learner 24,General Studies,Year 1,A,Botany,Quiz 1,93,100,77
+0025,Learner 25,General Studies,Year 1,A,Botany,Quiz 1,60,100,75
+0026,Learner 26,General Studies,Year 1,A,Botany,Quiz 1,64,100,85
+0027,Learner 27,General Studies,Year 1,A,Botany,Quiz 1,54,100,75
+0028,Learner 28,General Studies,Year 1,A,Botany,Quiz 1,89,100,71
+0029,Learner 29,General Studies,Year 1,A,Botany,Quiz 1,67,100,95
+0030,Learner 30,General Studies,Year 1,A,Botany,Quiz 1,64,100,71
+0031,Learner 31,General Studies,Year 1,B,Botany,Quiz 1,51,100,72
+0032,Learner 32,General Studies,Year 1,B,Botany,Quiz 1,73,100,100
+0033,Learner 33,General Studies,Year 1,B,Botany,Quiz 1,50,100,75
+0034,Learner 34,General Studies,Year 1,B,Botany,Quiz 1,71,100,95
+0035,Learner 35,General Studies,Year 1,B,Botany,Quiz 1,84,100,69
+0036,Learner 36,General Studies,Year 1,B,Botany,Quiz 1,92,100,99
+0037,Learner 37,General Studies,Year 1,B,Botany,Quiz 1,54,100,83
+0038,Learner 38,General Studies,Year 1,B,Botany,Quiz 1,64,100,90
+0039,Learner 39,General Studies,Year 1,B,Botany,Quiz 1,65,100,68
+0040,Learner 40,General Studies,Year 1,B,Botany,Quiz 1,76,100,96
+0041,Learner 41,General Studies,Year 1,B,Botany,Quiz 1,67,100,75
+0042,Learner 42,General Studies,Year 1,B,Botany,Quiz 1,83,100,66
+0043,Learner 43,General Studies,Year 1,B,Botany,Quiz 1,79,100,99
+0044,Learner 44,General Studies,Year 1,B,Botany,Quiz 1,90,100,78
+0045,Learner 45,General Studies,Year 1,B,Botany,Quiz 1,54,100,74
+0046,Learner 46,General Studies,Year 1,B,Botany,Quiz 1,65,100,96
+0047,Learner 47,General Studies,Year 1,B,Botany,Quiz 1,79,100,93
+0048,Learner 48,General Studies,Year 1,B,Botany,Quiz 1,73,100,80
+0049,Learner 49,General Studies,Year 1,B,Botany,Quiz 1,60,100,72
+0050,Learner 50,General Studies,Year 1,B,Botany,Quiz 1,59,100,65
+0051,Learner 51,General Studies,Year 1,B,Botany,Quiz 1,66,100,95
+0052,Learner 52,General Studies,Year 1,B,Botany,Quiz 1,71,100,75
+0053,Learner 53,General Studies,Year 1,B,Botany,Quiz 1,59,100,73
+0054,Learner 54,General Studies,Year 1,B,Botany,Quiz 1,91,100,95
+0055,Learner 55,General Studies,Year 1,B,Botany,Quiz 1,52,100,70
+0056,Learner 56,General Studies,Year 1,B,Botany,Quiz 1,51,100,98
+0057,Learner 57,General Studies,Year 1,B,Botany,Quiz 1,58,100,67
+0058,Learner 58,General Studies,Year 1,B,Botany,Quiz 1,83,100,80
+0059,Learner 59,General Studies,Year 1,B,Botany,Quiz 1,87,100,81
+0060,Learner 60,General Studies,Year 1,B,Botany,Quiz 1,66,100,100
+0001,Learner 01,General Studies,Year 1,A,Poetry,Quiz 1,65,100,79
+0002,Learner 02,General Studies,Year 1,A,Poetry,Quiz 1,81,100,83
+0003,Learner 03,General Studies,Year 1,A,Poetry,Quiz 1,72,100,90
+0004,Learner 04,General Studies,Year 1,A,Poetry,Quiz 1,81,100,96
+0005,Learner 05,General Studies,Year 1,A,Poetry,Quiz 1,91,100,90
+0006,Learner 06,General Studies,Year 1,A,Poetry,Quiz 1,88,100,97
+0007,Learner 07,General Studies,Year 1,A,Poetry,Quiz 1,87,100,97
+0008,Learner 08,General Studies,Year 1,A,Poetry,Quiz 1,54,100,97
+0009,Learner 09,General Studies,Year 1,A,Poetry,Quiz 1,64,100,85
+0010,Learner 10,General Studies,Year 1,A,Poetry,Quiz 1,81,100,87
+0011,Learner 11,General Studies,Year 1,A,Poetry,Quiz 1,91,100,100
+0012,Learner 12,General Studies,Year 1,A,Poetry,Quiz 1,57,100,98
+0013,Learner 13,General Studies,Year 1,A,Poetry,Quiz 1,77,100,69
+0014,Learner 14,General Studies,Year 1,A,Poetry,Quiz 1,60,100,96
+0015,Learner 15,General Studies,Year 1,A,Poetry,Quiz 1,77,100,90
+0016,Learner 16,General Studies,Year 1,A,Poetry,Quiz 1,73,100,83
+0017,Learner 17,General Studies,Year 1,A,Poetry,Quiz 1,59,100,94
+0018,Learner 18,General Studies,Year 1,A,Poetry,Quiz 1,65,100,79
+0019,Learner 19,General Studies,Year 1,A,Poetry,Quiz 1,77,100,93
+0020,Learner 20,General Studies,Year 1,A,Poetry,Quiz 1,94,100,74
+0021,Learner 21,General Studies,Year 1,A,Poetry,Quiz 1,68,100,71
+0022,Learner 22,General Studies,Year 1,A,Poetry,Quiz 1,74,100,97
+0023,Learner 23,General Studies,Year 1,A,Poetry,Quiz 1,53,100,79
+0024,Learner 24,General Studies,Year 1,A,Poetry,Quiz 1,57,100,70
+0025,Learner 25,General Studies,Year 1,A,Poetry,Quiz 1,69,100,68
+0026,Learner 26,General Studies,Year 1,A,Poetry,Quiz 1,52,100,82
+0027,Learner 27,General Studies,Year 1,A,Poetry,Quiz 1,65,100,67
+0028,Learner 28,General Studies,Year 1,A,Poetry,Quiz 1,88,100,96
+0029,Learner 29,General Studies,Year 1,A,Poetry,Quiz 1,66,100,89
+0030,Learner 30,General Studies,Year 1,A,Poetry,Quiz 1,72,100,68
+0031,Learner 31,General Studies,Year 1,B,Poetry,Quiz 1,90,100,100
+0032,Learner 32,General Studies,Year 1,B,Poetry,Quiz 1,91,100,74
+0033,Learner 33,General Studies,Year 1,B,Poetry,Quiz 1,90,100,70
+0034,Learner 34,General Studies,Year 1,B,Poetry,Quiz 1,75,100,75
+0035,Learner 35,General Studies,Year 1,B,Poetry,Quiz 1,70,100,94
+0036,Learner 36,General Studies,Year 1,B,Poetry,Quiz 1,62,100,87
+0037,Learner 37,General Studies,Year 1,B,Poetry,Quiz 1,79,100,87
+0038,Learner 38,General Studies,Year 1,B,Poetry,Quiz 1,89,100,98
+0039,Learner 39,General Studies,Year 1,B,Poetry,Quiz 1,91,100,81
+0040,Learner 40,General Studies,Year 1,B,Poetry,Quiz 1,92,100,77
+0041,Learner 41,General Studies,Year 1,B,Poetry,Quiz 1,84,100,95
+0042,Learner 42,General Studies,Year 1,B,Poetry,Quiz 1,76,100,87
+0043,Learner 43,General Studies,Year 1,B,Poetry,Quiz 1,83,100,87
+0044,Learner 44,General Studies,Year 1,B,Poetry,Quiz 1,54,100,74
+0045,Learner 45,General Studies,Year 1,B,Poetry,Quiz 1,75,100,99
+0046,Learner 46,General Studies,Year 1,B,Poetry,Quiz 1,83,100,96
+0047,Learner 47,General Studies,Year 1,B,Poetry,Quiz 1,95,100,98
+0048,Learner 48,General Studies,Year 1,B,Poetry,Quiz 1,57,100,75
+0049,Learner 49,General Studies,Year 1,B,Poetry,Quiz 1,87,100,65
+0050,Learner 50,General Studies,Year 1,B,Poetry,Quiz 1,61,100,97
+0051,Learner 51,General Studies,Year 1,B,Poetry,Quiz 1,61,100,65
+0052,Learner 52,General Studies,Year 1,B,Poetry,Quiz 1,64,100,78
+0053,Learner 53,General Studies,Year 1,B,Poetry,Quiz 1,80,100,100
+0054,Learner 54,General Studies,Year 1,B,Poetry,Quiz 1,54,100,83
+0055,Learner 55,General Studies,Year 1,B,Poetry,Quiz 1,59,100,94
+0056,Learner 56,General Studies,Year 1,B,Poetry,Quiz 1,81,100,76
+0057,Learner 57,General Studies,Year 1,B,Poetry,Quiz 1,50,100,75
+0058,Learner 58,General Studies,Year 1,B,Poetry,Quiz 1,79,100,98
+0059,Learner 59,General Studies,Year 1,B,Poetry,Quiz 1,70,100,93
+0060,Learner 60,General Studies,Year 1,B,Poetry,Quiz 1,69,100,75
+0001,Learner 01,General Studies,Year 1,A,Geography,Quiz 1,57,100,98
+0002,Learner 02,General Studies,Year 1,A,Geography,Quiz 1,58,100,100
+0003,Learner 03,General Studies,Year 1,A,Geography,Quiz 1,74,100,96
+0004,Learner 04,General Studies,Year 1,A,Geography,Quiz 1,86,100,74
+0005,Learner 05,General Studies,Year 1,A,Geography,Quiz 1,74,100,89
+0006,Learner 06,General Studies,Year 1,A,Geography,Quiz 1,61,100,72
+0007,Learner 07,General Studies,Year 1,A,Geography,Quiz 1,65,100,80
+0008,Learner 08,General Studies,Year 1,A,Geography,Quiz 1,53,100,69
+0009,Learner 09,General Studies,Year 1,A,Geography,Quiz 1,69,100,86
+0010,Learner 10,General Studies,Year 1,A,Geography,Quiz 1,86,100,72
+0011,Learner 11,General Studies,Year 1,A,Geography,Quiz 1,64,100,71
+0012,Learner 12,General Studies,Year 1,A,Geography,Quiz 1,68,100,79
+0013,Learner 13,General Studies,Year 1,A,Geography,Quiz 1,70,100,86
+0014,Learner 14,General Studies,Year 1,A,Geography,Quiz 1,88,100,96
+0015,Learner 15,General Studies,Year 1,A,Geography,Quiz 1,70,100,75
+0016,Learner 16,General Studies,Year 1,A,Geography,Quiz 1,83,100,75
+0017,Learner 17,General Studies,Year 1,A,Geography,Quiz 1,79,100,70
+0018,Learner 18,General Studies,Year 1,A,Geography,Quiz 1,54,100,80
+0019,Learner 19,General Studies,Year 1,A,Geography,Quiz 1,95,100,68
+0020,Learner 20,General Studies,Year 1,A,Geography,Quiz 1,54,100,92
+0021,Learner 21,General Studies,Year 1,A,Geography,Quiz 1,68,100,82
+0022,Learner 22,General Studies,Year 1,A,Geography,Quiz 1,82,100,67
+0023,Learner 23,General Studies,Year 1,A,Geography,Quiz 1,89,100,88
+0024,Learner 24,General Studies,Year 1,A,Geography,Quiz 1,68,100,94
+0025,Learner 25,General Studies,Year 1,A,Geography,Quiz 1,66,100,91
+0026,Learner 26,General Studies,Year 1,A,Geography,Quiz 1,83,100,86
+0027,Learner 27,General Studies,Year 1,A,Geography,Quiz 1,83,100,87
+0028,Learner 28,General Studies,Year 1,A,Geography,Quiz 1,78,100,95
+0029,Learner 29,General Studies,Year 1,A,Geography,Quiz 1,66,100,82
+0030,Learner 30,General Studies,Year 1,A,Geography,Quiz 1,76,100,72
+0031,Learner 31,General Studies,Year 1,B,Geography,Quiz 1,78,100,75
+0032,Learner 32,General Studies,Year 1,B,Geography,Quiz 1,65,100,94
+0033,Learner 33,General Studies,Year 1,B,Geography,Quiz 1,78,100,85
+0034,Learner 34,General Studies,Year 1,B,Geography,Quiz 1,79,100,83
+0035,Learner 35,General Studies,Year 1,B,Geography,Quiz 1,61,100,95
+0036,Learner 36,General Studies,Year 1,B,Geography,Quiz 1,57,100,65
+0037,Learner 37,General Studies,Year 1,B,Geography,Quiz 1,87,100,97
+0038,Learner 38,General Studies,Year 1,B,Geography,Quiz 1,69,100,66
+0039,Learner 39,General Studies,Year 1,B,Geography,Quiz 1,70,100,85
+0040,Learner 40,General Studies,Year 1,B,Geography,Quiz 1,74,100,88
+0041,Learner 41,General Studies,Year 1,B,Geography,Quiz 1,77,100,65
+0042,Learner 42,General Studies,Year 1,B,Geography,Quiz 1,60,100,89
+0043,Learner 43,General Studies,Year 1,B,Geography,Quiz 1,68,100,68
+0044,Learner 44,General Studies,Year 1,B,Geography,Quiz 1,78,100,91
+0045,Learner 45,General Studies,Year 1,B,Geography,Quiz 1,64,100,98
+0046,Learner 46,General Studies,Year 1,B,Geography,Quiz 1,85,100,97
+0047,Learner 47,General Studies,Year 1,B,Geography,Quiz 1,74,100,87
+0048,Learner 48,General Studies,Year 1,B,Geography,Quiz 1,55,100,90
+0049,Learner 49,General Studies,Year 1,B,Geography,Quiz 1,53,100,69
+0050,Learner 50,General Studies,Year 1,B,Geography,Quiz 1,59,100,91
+0051,Learner 51,General Studies,Year 1,B,Geography,Quiz 1,68,100,77
+0052,Learner 52,General Studies,Year 1,B,Geography,Quiz 1,68,100,83
+0053,Learner 53,General Studies,Year 1,B,Geography,Quiz 1,71,100,85
+0054,Learner 54,General Studies,Year 1,B,Geography,Quiz 1,76,100,94
+0055,Learner 55,General Studies,Year 1,B,Geography,Quiz 1,52,100,73
+0056,Learner 56,General Studies,Year 1,B,Geography,Quiz 1,57,100,94
+0057,Learner 57,General Studies,Year 1,B,Geography,Quiz 1,65,100,97
+0058,Learner 58,General Studies,Year 1,B,Geography,Quiz 1,79,100,78
+0059,Learner 59,General Studies,Year 1,B,Geography,Quiz 1,60,100,73
+0060,Learner 60,General Studies,Year 1,B,Geography,Quiz 1,65,100,89
+0001,Learner 01,General Studies,Year 1,A,Robotics,Quiz 1,75,100,100
+0002,Learner 02,General Studies,Year 1,A,Robotics,Quiz 1,90,100,86
+0003,Learner 03,General Studies,Year 1,A,Robotics,Quiz 1,63,100,92
+0004,Learner 04,General Studies,Year 1,A,Robotics,Quiz 1,86,100,86
+0005,Learner 05,General Studies,Year 1,A,Robotics,Quiz 1,60,100,96
+0006,Learner 06,General Studies,Year 1,A,Robotics,Quiz 1,76,100,85
+0007,Learner 07,General Studies,Year 1,A,Robotics,Quiz 1,65,100,75
+0008,Learner 08,General Studies,Year 1,A,Robotics,Quiz 1,85,100,87
+0009,Learner 09,General Studies,Year 1,A,Robotics,Quiz 1,63,100,88
+0010,Learner 10,General Studies,Year 1,A,Robotics,Quiz 1,58,100,81
+0011,Learner 11,General Studies,Year 1,A,Robotics,Quiz 1,94,100,78
+0012,Learner 12,General Studies,Year 1,A,Robotics,Quiz 1,73,100,90
+0013,Learner 13,General Studies,Year 1,A,Robotics,Quiz 1,66,100,86
+0014,Learner 14,General Studies,Year 1,A,Robotics,Quiz 1,68,100,72
+0015,Learner 15,General Studies,Year 1,A,Robotics,Quiz 1,78,100,92
+0016,Learner 16,General Studies,Year 1,A,Robotics,Quiz 1,90,100,77
+0017,Learner 17,General Studies,Year 1,A,Robotics,Quiz 1,79,100,85
+0018,Learner 18,General Studies,Year 1,A,Robotics,Quiz 1,89,100,68
+0019,Learner 19,General Studies,Year 1,A,Robotics,Quiz 1,70,100,92
+0020,Learner 20,General Studies,Year 1,A,Robotics,Quiz 1,63,100,83
+0021,Learner 21,General Studies,Year 1,A,Robotics,Quiz 1,89,100,70
+0022,Learner 22,General Studies,Year 1,A,Robotics,Quiz 1,95,100,83
+0023,Learner 23,General Studies,Year 1,A,Robotics,Quiz 1,59,100,88
+0024,Learner 24,General Studies,Year 1,A,Robotics,Quiz 1,53,100,71
+0025,Learner 25,General Studies,Year 1,A,Robotics,Quiz 1,81,100,98
+0026,Learner 26,General Studies,Year 1,A,Robotics,Quiz 1,62,100,85
+0027,Learner 27,General Studies,Year 1,A,Robotics,Quiz 1,61,100,89
+0028,Learner 28,General Studies,Year 1,A,Robotics,Quiz 1,90,100,77
+0029,Learner 29,General Studies,Year 1,A,Robotics,Quiz 1,54,100,72
+0030,Learner 30,General Studies,Year 1,A,Robotics,Quiz 1,67,100,88
+0031,Learner 31,General Studies,Year 1,B,Robotics,Quiz 1,66,100,97
+0032,Learner 32,General Studies,Year 1,B,Robotics,Quiz 1,81,100,73
+0033,Learner 33,General Studies,Year 1,B,Robotics,Quiz 1,95,100,65
+0034,Learner 34,General Studies,Year 1,B,Robotics,Quiz 1,89,100,65
+0035,Learner 35,General Studies,Year 1,B,Robotics,Quiz 1,71,100,96
+0036,Learner 36,General Studies,Year 1,B,Robotics,Quiz 1,55,100,89
+0037,Learner 37,General Studies,Year 1,B,Robotics,Quiz 1,86,100,89
+0038,Learner 38,General Studies,Year 1,B,Robotics,Quiz 1,72,100,81
+0039,Learner 39,General Studies,Year 1,B,Robotics,Quiz 1,68,100,70
+0040,Learner 40,General Studies,Year 1,B,Robotics,Quiz 1,73,100,67
+0041,Learner 41,General Studies,Year 1,B,Robotics,Quiz 1,85,100,97
+0042,Learner 42,General Studies,Year 1,B,Robotics,Quiz 1,72,100,97
+0043,Learner 43,General Studies,Year 1,B,Robotics,Quiz 1,52,100,99
+0044,Learner 44,General Studies,Year 1,B,Robotics,Quiz 1,62,100,89
+0045,Learner 45,General Studies,Year 1,B,Robotics,Quiz 1,70,100,73
+0046,Learner 46,General Studies,Year 1,B,Robotics,Quiz 1,80,100,95
+0047,Learner 47,General Studies,Year 1,B,Robotics,Quiz 1,74,100,90
+0048,Learner 48,General Studies,Year 1,B,Robotics,Quiz 1,83,100,91
+0049,Learner 49,General Studies,Year 1,B,Robotics,Quiz 1,71,100,92
+0050,Learner 50,General Studies,Year 1,B,Robotics,Quiz 1,71,100,89
+0051,Learner 51,General Studies,Year 1,B,Robotics,Quiz 1,82,100,92
+0052,Learner 52,General Studies,Year 1,B,Robotics,Quiz 1,89,100,88
+0053,Learner 53,General Studies,Year 1,B,Robotics,Quiz 1,56,100,66
+0054,Learner 54,General Studies,Year 1,B,Robotics,Quiz 1,72,100,86
+0055,Learner 55,General Studies,Year 1,B,Robotics,Quiz 1,92,100,87
+0056,Learner 56,General Studies,Year 1,B,Robotics,Quiz 1,90,100,69
+0057,Learner 57,General Studies,Year 1,B,Robotics,Quiz 1,52,100,71
+0058,Learner 58,General Studies,Year 1,B,Robotics,Quiz 1,64,100,87
+0059,Learner 59,General Studies,Year 1,B,Robotics,Quiz 1,69,100,93
+0060,Learner 60,General Studies,Year 1,B,Robotics,Quiz 1,53,100,70
+0001,Learner 01,General Studies,Year 1,A,Algebra,Midterm,65,100,69
+0002,Learner 02,General Studies,Year 1,A,Algebra,Midterm,63,100,72
+0003,Learner 03,General Studies,Year 1,A,Algebra,Midterm,72,100,91
+0004,Learner 04,General Studies,Year 1,A,Algebra,Midterm,83,100,72
+0005,Learner 05,General Studies,Year 1,A,Algebra,Midterm,60,100,92
+0006,Learner 06,General Studies,Year 1,A,Algebra,Midterm,77,100,95
+0007,Learner 07,General Studies,Year 1,A,Algebra,Midterm,62,100,87
+0008,Learner 08,General Studies,Year 1,A,Algebra,Midterm,67,100,82
+0009,Learner 09,General Studies,Year 1,A,Algebra,Midterm,94,100,91
+0010,Learner 10,General Studies,Year 1,A,Algebra,Midterm,82,100,71
+0011,Learner 11,General Studies,Year 1,A,Algebra,Midterm,78,100,75
+0012,Learner 12,General Studies,Year 1,A,Algebra,Midterm,67,100,72
+0013,Learner 13,General Studies,Year 1,A,Algebra,Midterm,69,100,79
+0014,Learner 14,General Studies,Year 1,A,Algebra,Midterm,84,100,93
+0015,Learner 15,General Studies,Year 1,A,Algebra,Midterm,59,100,80
+0016,Learner 16,General Studies,Year 1,A,Algebra,Midterm,56,100,98
+0017,Learner 17,General Studies,Year 1,A,Algebra,Midterm,89,100,65
+0018,Learner 18,General Studies,Year 1,A,Algebra,Midterm,91,100,85
+0019,Learner 19,General Studies,Year 1,A,Algebra,Midterm,76,100,70
+0020,Learner 20,General Studies,Year 1,A,Algebra,Midterm,90,100,76
+0021,Learner 21,General Studies,Year 1,A,Algebra,Midterm,63,100,76
+0022,Learner 22,General Studies,Year 1,A,Algebra,Midterm,76,100,93
+0023,Learner 23,General Studies,Year 1,A,Algebra,Midterm,58,100,96
+0024,Learner 24,General Studies,Year 1,A,Algebra,Midterm,54,100,78
+0025,Learner 25,General Studies,Year 1,A,Algebra,Midterm,79,100,78
+0026,Learner 26,General Studies,Year 1,A,Algebra,Midterm,83,100,66
+0027,Learner 27,General Studies,Year 1,A,Algebra,Midterm,94,100,78
+0028,Learner 28,General Studies,Year 1,A,Algebra,Midterm,64,100,87
+0029,Learner 29,General Studies,Year 1,A,Algebra,Midterm,59,100,92
+0030,Learner 30,General Studies,Year 1,A,Algebra,Midterm,80,100,91
+0031,Learner 31,General Studies,Year 1,B,Algebra,Midterm,91,100,97
+0032,Learner 32,General Studies,Year 1,B,Algebra,Midterm,66,100,95
+0033,Learner 33,General Studies,Year 1,B,Algebra,Midterm,57,100,91
+0034,Learner 34,General Studies,Year 1,B,Algebra,Midterm,72,100,76
+0035,Learner 35,General Studies,Year 1,B,Algebra,Midterm,62,100,100
+0036,Learner 36,General Studies,Year 1,B,Algebra,Midterm,56,100,87
+0037,Learner 37,General Studies,Year 1,B,Algebra,Midterm,80,100,79
+0038,Learner 38,General Studies,Year 1,B,Algebra,Midterm,56,100,96
+0039,Learner 39,General Studies,Year 1,B,Algebra,Midterm,81,100,91
+0040,Learner 40,General Studies,Year 1,B,Algebra,Midterm,91,100,84
+0041,Learner 41,General Studies,Year 1,B,Algebra,Midterm,87,100,75
+0042,Learner 42,General Studies,Year 1,B,Algebra,Midterm,59,100,89
+0043,Learner 43,General Studies,Year 1,B,Algebra,Midterm,86,100,66
+0044,Learner 44,General Studies,Year 1,B,Algebra,Midterm,56,100,99
+0045,Learner 45,General Studies,Year 1,B,Algebra,Midterm,73,100,86
+0046,Learner 46,General Studies,Year 1,B,Algebra,Midterm,83,100,91
+0047,Learner 47,General Studies,Year 1,B,Algebra,Midterm,52,100,76
+0048,Learner 48,General Studies,Year 1,B,Algebra,Midterm,65,100,77
+0049,Learner 49,General Studies,Year 1,B,Algebra,Midterm,58,100,71
+0050,Learner 50,General Studies,Year 1,B,Algebra,Midterm,94,100,83
+0051,Learner 51,General Studies,Year 1,B,Algebra,Midterm,85,100,76
+0052,Learner 52,General Studies,Year 1,B,Algebra,Midterm,71,100,72
+0053,Learner 53,General Studies,Year 1,B,Algebra,Midterm,89,100,70
+0054,Learner 54,General Studies,Year 1,B,Algebra,Midterm,73,100,65
+0055,Learner 55,General Studies,Year 1,B,Algebra,Midterm,53,100,80
+0056,Learner 56,General Studies,Year 1,B,Algebra,Midterm,63,100,92
+0057,Learner 57,General Studies,Year 1,B,Algebra,Midterm,87,100,100
+0058,Learner 58,General Studies,Year 1,B,Algebra,Midterm,86,100,99
+0059,Learner 59,General Studies,Year 1,B,Algebra,Midterm,65,100,69
+0060,Learner 60,General Studies,Year 1,B,Algebra,Midterm,57,100,94
+0001,Learner 01,General Studies,Year 1,A,Botany,Midterm,62,100,82
+0002,Learner 02,General Studies,Year 1,A,Botany,Midterm,79,100,96
+0003,Learner 03,General Studies,Year 1,A,Botany,Midterm,66,100,100
+0004,Learner 04,General Studies,Year 1,A,Botany,Midterm,77,100,67
+0005,Learner 05,General Studies,Year 1,A,Botany,Midterm,71,100,86
+0006,Learner 06,General Studies,Year 1,A,Botany,Midterm,90,100,90
+0007,Learner 07,General Studies,Year 1,A,Botany,Midterm,57,100,78
+0008,Learner 08,General Studies,Year 1,A,Botany,Midterm,75,100,76
+0009,Learner 09,General Studies,Year 1,A,Botany,Midterm,76,100,91
+0010,Learner 10,General Studies,Year 1,A,Botany,Midterm,92,100,84
+0011,Learner 11,General Studies,Year 1,A,Botany,Midterm,66,100,95
+0012,Learner 12,General Studies,Year 1,A,Botany,Midterm,68,100,83
+0013,Learner 13,General Studies,Year 1,A,Botany,Midterm,51,100,84
+0014,Learner 14,General Studies,Year 1,A,Botany,Midterm,91,100,85
+0015,Learner 15,General Studies,Year 1,A,Botany,Midterm,76,100,85
+0016,Learner 16,General Studies,Year 1,A,Botany,Midterm,80,100,76
+0017,Learner 17,General Studies,Year 1,A,Botany,Midterm,69,100,70
+0018,Learner 18,General Studies,Year 1,A,Botany,Midterm,71,100,80
+0019,Learner 19,General Studies,Year 1,A,Botany,Midterm,75,100,68
+0020,Learner 20,General Studies,Year 1,A,Botany,Midterm,80,100,65
+0021,Learner 21,General Studies,Year 1,A,Botany,Midterm,63,100,65
+0022,Learner 22,General Studies,Year 1,A,Botany,Midterm,83,100,67
+0023,Learner 23,General Studies,Year 1,A,Botany,Midterm,71,100,81
+0024,Learner 24,General Studies,Year 1,A,Botany,Midterm,76,100,71
+0025,Learner 25,General Studies,Year 1,A,Botany,Midterm,78,100,92
+0026,Learner 26,General Studies,Year 1,A,Botany,Midterm,70,100,65
+0027,Learner 27,General Studies,Year 1,A,Botany,Midterm,92,100,98
+0028,Learner 28,General Studies,Year 1,A,Botany,Midterm,68,100,71
+0029,Learner 29,General Studies,Year 1,A,Botany,Midterm,87,100,91
+0030,Learner 30,General Studies,Year 1,A,Botany,Midterm,53,100,75
+0031,Learner 31,General Studies,Year 1,B,Botany,Midterm,69,100,73
+0032,Learner 32,General Studies,Year 1,B,Botany,Midterm,76,100,90
+0033,Learner 33,General Studies,Year 1,B,Botany,Midterm,88,100,86
+0034,Learner 34,General Studies,Year 1,B,Botany,Midterm,81,100,85
+0035,Learner 35,General Studies,Year 1,B,Botany,Midterm,80,100,71
+0036,Learner 36,General Studies,Year 1,B,Botany,Midterm,72,100,90
+0037,Learner 37,General Studies,Year 1,B,Botany,Midterm,54,100,84
+0038,Learner 38,General Studies,Year 1,B,Botany,Midterm,72,100,65
+0039,Learner 39,General Studies,Year 1,B,Botany,Midterm,69,100,67
+0040,Learner 40,General Studies,Year 1,B,Botany,Midterm,62,100,92
+0041,Learner 41,General Studies,Year 1,B,Botany,Midterm,81,100,97
+0042,Learner 42,General Studies,Year 1,B,Botany,Midterm,60,100,98
+0043,Learner 43,General Studies,Year 1,B,Botany,Midterm,79,100,75
+0044,Learner 44,General Studies,Year 1,B,Botany,Midterm,90,100,92
+0045,Learner 45,General Studies,Year 1,B,Botany,Midterm,53,100,70
+0046,Learner 46,General Studies,Year 1,B,Botany,Midterm,75,100,80
+0047,Learner 47,General Studies,Year 1,B,Botany,Midterm,86,100,83
+0048,Learner 48,General Studies,Year 1,B,Botany,Midterm,61,100,84
+0049,Learner 49,General Studies,Year 1,B,Botany,Midterm,69,100,98
+0050,Learner 50,General Studies,Year 1,B,Botany,Midterm,91,100,85
+0051,Learner 51,General Studies,Year 1,B,Botany,Midterm,93,100,81
+0052,Learner 52,General Studies,Year 1,B,Botany,Midterm,69,100,88
+0053,Learner 53,General Studies,Year 1,B,Botany,Midterm,68,100,97
+0054,Learner 54,General Studies,Year 1,B,Botany,Midterm,78,100,93
+0055,Learner 55,General Studies,Year 1,B,Botany,Midterm,56,100,74
+0056,Learner 56,General Studies,Year 1,B,Botany,Midterm,90,100,79
+0057,Learner 57,General Studies,Year 1,B,Botany,Midterm,57,100,72
+0058,Learner 58,General Studies,Year 1,B,Botany,Midterm,59,100,86
+0059,Learner 59,General Studies,Year 1,B,Botany,Midterm,60,100,82
+0060,Learner 60,General Studies,Year 1,B,Botany,Midterm,87,100,69
+0001,Learner 01,General Studies,Year 1,A,Poetry,Midterm,89,100,84
+0002,Learner 02,General Studies,Year 1,A,Poetry,Midterm,71,100,85
+0003,Learner 03,General Studies,Year 1,A,Poetry,Midterm,67,100,81
+0004,Learner 04,General Studies,Year 1,A,Poetry,Midterm,95,100,99
+0005,Learner 05,General Studies,Year 1,A,Poetry,Midterm,79,100,92
+0006,Learner 06,General Studies,Year 1,A,Poetry,Midterm,55,100,94
+0007,Learner 07,General Studies,Year 1,A,Poetry,Midterm,80,100,83
+0008,Learner 08,General Studies,Year 1,A,Poetry,Midterm,68,100,81
+0009,Learner 09,General Studies,Year 1,A,Poetry,Midterm,70,100,78
+0010,Learner 10,General Studies,Year 1,A,Poetry,Midterm,68,100,70
+0011,Learner 11,General Studies,Year 1,A,Poetry,Midterm,55,100,78
+0012,Learner 12,General Studies,Year 1,A,Poetry,Midterm,53,100,97
+0013,Learner 13,General Studies,Year 1,A,Poetry,Midterm,80,100,89
+0014,Learner 14,General Studies,Year 1,A,Poetry,Midterm,67,100,81
+0015,Learner 15,General Studies,Year 1,A,Poetry,Midterm,67,100,87
+0016,Learner 16,General Studies,Year 1,A,Poetry,Midterm,51,100,94
+0017,Learner 17,General Studies,Year 1,A,Poetry,Midterm,56,100,75
+0018,Learner 18,General Studies,Year 1,A,Poetry,Midterm,69,100,75
+0019,Learner 19,General Studies,Year 1,A,Poetry,Midterm,76,100,65
+0020,Learner 20,General Studies,Year 1,A,Poetry,Midterm,70,100,78
+0021,Learner 21,General Studies,Year 1,A,Poetry,Midterm,56,100,84
+0022,Learner 22,General Studies,Year 1,A,Poetry,Midterm,81,100,74
+0023,Learner 23,General Studies,Year 1,A,Poetry,Midterm,87,100,79
+0024,Learner 24,General Studies,Year 1,A,Poetry,Midterm,60,100,75
+0025,Learner 25,General Studies,Year 1,A,Poetry,Midterm,73,100,94
+0026,Learner 26,General Studies,Year 1,A,Poetry,Midterm,54,100,76
+0027,Learner 27,General Studies,Year 1,A,Poetry,Midterm,77,100,82
+0028,Learner 28,General Studies,Year 1,A,Poetry,Midterm,62,100,90
+0029,Learner 29,General Studies,Year 1,A,Poetry,Midterm,72,100,81
+0030,Learner 30,General Studies,Year 1,A,Poetry,Midterm,55,100,73
+0031,Learner 31,General Studies,Year 1,B,Poetry,Midterm,62,100,77
+0032,Learner 32,General Studies,Year 1,B,Poetry,Midterm,93,100,74
+0033,Learner 33,General Studies,Year 1,B,Poetry,Midterm,52,100,78
+0034,Learner 34,General Studies,Year 1,B,Poetry,Midterm,88,100,86
+0035,Learner 35,General Studies,Year 1,B,Poetry,Midterm,57,100,65
+0036,Learner 36,General Studies,Year 1,B,Poetry,Midterm,62,100,99
+0037,Learner 37,General Studies,Year 1,B,Poetry,Midterm,88,100,67
+0038,Learner 38,General Studies,Year 1,B,Poetry,Midterm,89,100,69
+0039,Learner 39,General Studies,Year 1,B,Poetry,Midterm,62,100,100
+0040,Learner 40,General Studies,Year 1,B,Poetry,Midterm,65,100,75
+0041,Learner 41,General Studies,Year 1,B,Poetry,Midterm,50,100,89
+0042,Learner 42,General Studies,Year 1,B,Poetry,Midterm,78,100,98
+0043,Learner 43,General Studies,Year 1,B,Poetry,Midterm,51,100,67
+0044,Learner 44,General Studies,Year 1,B,Poetry,Midterm,59,100,90
+0045,Learner 45,General Studies,Year 1,B,Poetry,Midterm,92,100,65
+0046,Learner 46,General Studies,Year 1,B,Poetry,Midterm,60,100,87
+0047,Learner 47,General Studies,Year 1,B,Poetry,Midterm,58,100,82
+0048,Learner 48,General Studies,Year 1,B,Poetry,Midterm,87,100,71
+0049,Learner 49,General Studies,Year 1,B,Poetry,Midterm,73,100,72
+0050,Learner 50,General Studies,Year 1,B,Poetry,Midterm,55,100,79
+0051,Learner 51,General Studies,Year 1,B,Poetry,Midterm,84,100,83
+0052,Learner 52,General Studies,Year 1,B,Poetry,Midterm,82,100,66
+0053,Learner 53,General Studies,Year 1,B,Poetry,Midterm,75,100,66
+0054,Learner 54,General Studies,Year 1,B,Poetry,Midterm,77,100,76
+0055,Learner 55,General Studies,Year 1,B,Poetry,Midterm,91,100,97
+0056,Learner 56,General Studies,Year 1,B,Poetry,Midterm,73,100,97
+0057,Learner 57,General Studies,Year 1,B,Poetry,Midterm,63,100,90
+0058,Learner 58,General Studies,Year 1,B,Poetry,Midterm,81,100,85
+0059,Learner 59,General Studies,Year 1,B,Poetry,Midterm,56,100,68
+0060,Learner 60,General Studies,Year 1,B,Poetry,Midterm,91,100,78
+0001,Learner 01,General Studies,Year 1,A,Geography,Midterm,95,100,87
+0002,Learner 02,General Studies,Year 1,A,Geography,Midterm,76,100,82
+0003,Learner 03,General Studies,Year 1,A,Geography,Midterm,56,100,81
+0004,Learner 04,General Studies,Year 1,A,Geography,Midterm,84,100,84
+0005,Learner 05,General Studies,Year 1,A,Geography,Midterm,62,100,78
+0006,Learner 06,General Studies,Year 1,A,Geography,Midterm,53,100,75
+0007,Learner 07,General Studies,Year 1,A,Geography,Midterm,71,100,83
+0008,Learner 08,General Studies,Year 1,A,Geography,Midterm,87,100,69
+0009,Learner 09,General Studies,Year 1,A,Geography,Midterm,93,100,75
+0010,Learner 10,General Studies,Year 1,A,Geography,Midterm,75,100,98
+0011,Learner 11,General Studies,Year 1,A,Geography,Midterm,80,100,75
+0012,Learner 12,General Studies,Year 1,A,Geography,Midterm,86,100,88
+0013,Learner 13,General Studies,Year 1,A,Geography,Midterm,63,100,69
+0014,Learner 14,General Studies,Year 1,A,Geography,Midterm,80,100,88
+0015,Learner 15,General Studies,Year 1,A,Geography,Midterm,71,100,81
+0016,Learner 16,General Studies,Year 1,A,Geography,Midterm,60,100,73
+0017,Learner 17,General Studies,Year 1,A,Geography,Midterm,67,100,78
+0018,Learner 18,General Studies,Year 1,A,Geography,Midterm,63,100,84
+0019,Learner 19,General Studies,Year 1,A,Geography,Midterm,80,100,75
+0020,Learner 20,General Studies,Year 1,A,Geography,Midterm,57,100,78
+0021,Learner 21,General Studies,Year 1,A,Geography,Midterm,75,100,73
+0022,Learner 22,General Studies,Year 1,A,Geography,Midterm,70,100,66
+0023,Learner 23,General Studies,Year 1,A,Geography,Midterm,56,100,85
+0024,Learner 24,General Studies,Year 1,A,Geography,Midterm,78,100,69
+0025,Learner 25,General Studies,Year 1,A,Geography,Midterm,63,100,100
+0026,Learner 26,General Studies,Year 1,A,Geography,Midterm,80,100,100
+0027,Learner 27,General Studies,Year 1,A,Geography,Midterm,87,100,76
+0028,Learner 28,General Studies,Year 1,A,Geography,Midterm,59,100,80
+0029,Learner 29,General Studies,Year 1,A,Geography,Midterm,64,100,97
+0030,Learner 30,General Studies,Year 1,A,Geography,Midterm,83,100,93
+0031,Learner 31,General Studies,Year 1,B,Geography,Midterm,51,100,96
+0032,Learner 32,General Studies,Year 1,B,Geography,Midterm,71,100,78
+0033,Learner 33,General Studies,Year 1,B,Geography,Midterm,73,100,76
+0034,Learner 34,General Studies,Year 1,B,Geography,Midterm,83,100,92
+0035,Learner 35,General Studies,Year 1,B,Geography,Midterm,52,100,76
+0036,Learner 36,General Studies,Year 1,B,Geography,Midterm,79,100,90
+0037,Learner 37,General Studies,Year 1,B,Geography,Midterm,90,100,89
+0038,Learner 38,General Studies,Year 1,B,Geography,Midterm,74,100,81
+0039,Learner 39,General Studies,Year 1,B,Geography,Midterm,69,100,86
+0040,Learner 40,General Studies,Year 1,B,Geography,Midterm,89,100,82
+0041,Learner 41,General Studies,Year 1,B,Geography,Midterm,68,100,99
+0042,Learner 42,General Studies,Year 1,B,Geography,Midterm,56,100,96
+0043,Learner 43,General Studies,Year 1,B,Geography,Midterm,67,100,73
+0044,Learner 44,General Studies,Year 1,B,Geography,Midterm,88,100,97
+0045,Learner 45,General Studies,Year 1,B,Geography,Midterm,64,100,65
+0046,Learner 46,General Studies,Year 1,B,Geography,Midterm,68,100,83
+0047,Learner 47,General Studies,Year 1,B,Geography,Midterm,60,100,72
+0048,Learner 48,General Studies,Year 1,B,Geography,Midterm,64,100,100
+0049,Learner 49,General Studies,Year 1,B,Geography,Midterm,51,100,65
+0050,Learner 50,General Studies,Year 1,B,Geography,Midterm,67,100,80
+0051,Learner 51,General Studies,Year 1,B,Geography,Midterm,74,100,72
+0052,Learner 52,General Studies,Year 1,B,Geography,Midterm,50,100,81
+0053,Learner 53,General Studies,Year 1,B,Geography,Midterm,79,100,98
+0054,Learner 54,General Studies,Year 1,B,Geography,Midterm,92,100,87
+0055,Learner 55,General Studies,Year 1,B,Geography,Midterm,85,100,81
+0056,Learner 56,General Studies,Year 1,B,Geography,Midterm,69,100,69
+0057,Learner 57,General Studies,Year 1,B,Geography,Midterm,77,100,73
+0058,Learner 58,General Studies,Year 1,B,Geography,Midterm,95,100,92
+0059,Learner 59,General Studies,Year 1,B,Geography,Midterm,93,100,89
+0060,Learner 60,General Studies,Year 1,B,Geography,Midterm,71,100,91
+0001,Learner 01,General Studies,Year 1,A,Robotics,Midterm,79,100,65
+0002,Learner 02,General Studies,Year 1,A,Robotics,Midterm,94,100,82
+0003,Learner 03,General Studies,Year 1,A,Robotics,Midterm,77,100,93
+0004,Learner 04,General Studies,Year 1,A,Robotics,Midterm,67,100,93
+0005,Learner 05,General Studies,Year 1,A,Robotics,Midterm,68,100,84
+0006,Learner 06,General Studies,Year 1,A,Robotics,Midterm,72,100,95
+0007,Learner 07,General Studies,Year 1,A,Robotics,Midterm,88,100,68
+0008,Learner 08,General Studies,Year 1,A,Robotics,Midterm,69,100,78
+0009,Learner 09,General Studies,Year 1,A,Robotics,Midterm,58,100,82
+0010,Learner 10,General Studies,Year 1,A,Robotics,Midterm,61,100,83
+0011,Learner 11,General Studies,Year 1,A,Robotics,Midterm,59,100,80
+0012,Learner 12,General Studies,Year 1,A,Robotics,Midterm,51,100,92
+0013,Learner 13,General Studies,Year 1,A,Robotics,Midterm,82,100,100
+0014,Learner 14,General Studies,Year 1,A,Robotics,Midterm,51,100,68
+0015,Learner 15,General Studies,Year 1,A,Robotics,Midterm,63,100,76
+0016,Learner 16,General Studies,Year 1,A,Robotics,Midterm,56,100,82
+0017,Learner 17,General Studies,Year 1,A,Robotics,Midterm,58,100,71
+0018,Learner 18,General Studies,Year 1,A,Robotics,Midterm,91,100,99
+0019,Learner 19,General Studies,Year 1,A,Robotics,Midterm,92,100,78
+0020,Learner 20,General Studies,Year 1,A,Robotics,Midterm,84,100,99
+0021,Learner 21,General Studies,Year 1,A,Robotics,Midterm,66,100,89
+0022,Learner 22,General Studies,Year 1,A,Robotics,Midterm,55,100,74
+0023,Learner 23,General Studies,Year 1,A,Robotics,Midterm,61,100,89
+0024,Learner 24,General Studies,Year 1,A,Robotics,Midterm,86,100,91
+0025,Learner 25,General Studies,Year 1,A,Robotics,Midterm,56,100,70
+0026,Learner 26,General Studies,Year 1,A,Robotics,Midterm,81,100,72
+0027,Learner 27,General Studies,Year 1,A,Robotics,Midterm,56,100,70
+0028,Learner 28,General Studies,Year 1,A,Robotics,Midterm,56,100,91
+0029,Learner 29,General Studies,Year 1,A,Robotics,Midterm,70,100,100
+0030,Learner 30,General Studies,Year 1,A,Robotics,Midterm,61,100,85
+0031,Learner 31,General Studies,Year 1,B,Robotics,Midterm,73,100,98
+0032,Learner 32,General Studies,Year 1,B,Robotics,Midterm,82,100,69
+0033,Learner 33,General Studies,Year 1,B,Robotics,Midterm,56,100,65
+0034,Learner 34,General Studies,Year 1,B,Robotics,Midterm,76,100,80
+0035,Learner 35,General Studies,Year 1,B,Robotics,Midterm,79,100,97
+0036,Learner 36,General Studies,Year 1,B,Robotics,Midterm,89,100,80
+0037,Learner 37,General Studies,Year 1,B,Robotics,Midterm,63,100,87
+0038,Learner 38,General Studies,Year 1,B,Robotics,Midterm,93,100,65
+0039,Learner 39,General Studies,Year 1,B,Robotics,Midterm,54,100,91
+0040,Learner 40,General Studies,Year 1,B,Robotics,Midterm,62,100,86
+0041,Learner 41,General Studies,Year 1,B,Robotics,Midterm,92,100,81
+0042,Learner 42,General Studies,Year 1,B,Robotics,Midterm,79,100,90
+0043,Learner 43,General Studies,Year 1,B,Robotics,Midterm,53,100,87
+0044,Learner 44,General Studies,Year 1,B,Robotics,Midterm,76,100,100
+0045,Learner 45,General Studies,Year 1,B,Robotics,Midterm,51,100,100
+0046,Learner 46,General Studies,Year 1,B,Robotics,Midterm,66,100,74
+0047,Learner 47,General Studies,Year 1,B,Robotics,Midterm,70,100,81
+0048,Learner 48,General Studies,Year 1,B,Robotics,Midterm,76,100,83
+0049,Learner 49,General Studies,Year 1,B,Robotics,Midterm,93,100,74
+0050,Learner 50,General Studies,Year 1,B,Robotics,Midterm,60,100,91
+0051,Learner 51,General Studies,Year 1,B,Robotics,Midterm,80,100,69
+0052,Learner 52,General Studies,Year 1,B,Robotics,Midterm,77,100,73
+0053,Learner 53,General Studies,Year 1,B,Robotics,Midterm,60,100,93
+0054,Learner 54,General Studies,Year 1,B,Robotics,Midterm,88,100,94
+0055,Learner 55,General Studies,Year 1,B,Robotics,Midterm,89,100,75
+0056,Learner 56,General Studies,Year 1,B,Robotics,Midterm,91,100,65
+0057,Learner 57,General Studies,Year 1,B,Robotics,Midterm,77,100,81
+0058,Learner 58,General Studies,Year 1,B,Robotics,Midterm,54,100,65
+0059,Learner 59,General Studies,Year 1,B,Robotics,Midterm,52,100,87
+0060,Learner 60,General Studies,Year 1,B,Robotics,Midterm,59,100,75
+0001,Learner 01,General Studies,Year 1,A,Algebra,Final,54,100,69
+0002,Learner 02,General Studies,Year 1,A,Algebra,Final,55,100,98
+0003,Learner 03,General Studies,Year 1,A,Algebra,Final,82,100,88
+0004,Learner 04,General Studies,Year 1,A,Algebra,Final,75,100,99
+0005,Learner 05,General Studies,Year 1,A,Algebra,Final,88,100,90
+0006,Learner 06,General Studies,Year 1,A,Algebra,Final,57,100,67
+0007,Learner 07,General Studies,Year 1,A,Algebra,Final,88,100,83
+0008,Learner 08,General Studies,Year 1,A,Algebra,Final,88,100,66
+0009,Learner 09,General Studies,Year 1,A,Algebra,Final,87,100,85
+0010,Learner 10,General Studies,Year 1,A,Algebra,Final,95,100,90
+0011,Learner 11,General Studies,Year 1,A,Algebra,Final,92,100,66
+0012,Learner 12,General Studies,Year 1,A,Algebra,Final,93,100,82
+0013,Learner 13,General Studies,Year 1,A,Algebra,Final,54,100,73
+0014,Learner 14,General Studies,Year 1,A,Algebra,Final,91,100,99
+0015,Learner 15,General Studies,Year 1,A,Algebra,Final,79,100,79
+0016,Learner 16,General Studies,Year 1,A,Algebra,Final,64,100,74
+0017,Learner 17,General Studies,Year 1,A,Algebra,Final,89,100,99
+0018,Learner 18,General Studies,Year 1,A,Algebra,Final,85,100,100
+0019,Learner 19,General Studies,Year 1,A,Algebra,Final,91,100,65
+0020,Learner 20,General Studies,Year 1,A,Algebra,Final,55,100,87
+0021,Learner 21,General Studies,Year 1,A,Algebra,Final,77,100,73
+0022,Learner 22,General Studies,Year 1,A,Algebra,Final,67,100,86
+0023,Learner 23,General Studies,Year 1,A,Algebra,Final,91,100,85
+0024,Learner 24,General Studies,Year 1,A,Algebra,Final,93,100,79
+0025,Learner 25,General Studies,Year 1,A,Algebra,Final,79,100,74
+0026,Learner 26,General Studies,Year 1,A,Algebra,Final,60,100,93
+0027,Learner 27,General Studies,Year 1,A,Algebra,Final,77,100,98
+0028,Learner 28,General Studies,Year 1,A,Algebra,Final,77,100,73
+0029,Learner 29,General Studies,Year 1,A,Algebra,Final,82,100,91
+0030,Learner 30,General Studies,Year 1,A,Algebra,Final,65,100,81
+0031,Learner 31,General Studies,Year 1,B,Algebra,Final,79,100,82
+0032,Learner 32,General Studies,Year 1,B,Algebra,Final,75,100,66
+0033,Learner 33,General Studies,Year 1,B,Algebra,Final,57,100,67
+0034,Learner 34,General Studies,Year 1,B,Algebra,Final,92,100,84
+0035,Learner 35,General Studies,Year 1,B,Algebra,Final,85,100,88
+0036,Learner 36,General Studies,Year 1,B,Algebra,Final,61,100,75
+0037,Learner 37,General Studies,Year 1,B,Algebra,Final,81,100,71
+0038,Learner 38,General Studies,Year 1,B,Algebra,Final,89,100,79
+0039,Learner 39,General Studies,Year 1,B,Algebra,Final,71,100,78
+0040,Learner 40,General Studies,Year 1,B,Algebra,Final,91,100,99
+0041,Learner 41,General Studies,Year 1,B,Algebra,Final,55,100,100
+0042,Learner 42,General Studies,Year 1,B,Algebra,Final,94,100,90
+0043,Learner 43,General Studies,Year 1,B,Algebra,Final,69,100,87
+0044,Learner 44,General Studies,Year 1,B,Algebra,Final,89,100,98
+0045,Learner 45,General Studies,Year 1,B,Algebra,Final,68,100,73
+0046,Learner 46,General Studies,Year 1,B,Algebra,Final,74,100,80
+0047,Learner 47,General Studies,Year 1,B,Algebra,Final,74,100,76
+0048,Learner 48,General Studies,Year 1,B,Algebra,Final,84,100,96
+0049,Learner 49,General Studies,Year 1,B,Algebra,Final,82,100,82
+0050,Learner 50,General Studies,Year 1,B,Algebra,Final,62,100,65
+0051,Learner 51,General Studies,Year 1,B,Algebra,Final,79,100,100
+0052,Learner 52,General Studies,Year 1,B,Algebra,Final,73,100,84
+0053,Learner 53,General Studies,Year 1,B,Algebra,Final,61,100,84
+0054,Learner 54,General Studies,Year 1,B,Algebra,Final,64,100,67
+0055,Learner 55,General Studies,Year 1,B,Algebra,Final,89,100,93
+0056,Learner 56,General Studies,Year 1,B,Algebra,Final,73,100,93
+0057,Learner 57,General Studies,Year 1,B,Algebra,Final,53,100,82
+0058,Learner 58,General Studies,Year 1,B,Algebra,Final,59,100,77
+0059,Learner 59,General Studies,Year 1,B,Algebra,Final,68,100,91
+0060,Learner 60,General Studies,Year 1,B,Algebra,Final,72,100,89
+0001,Learner 01,General Studies,Year 1,A,Botany,Final,68,100,89
+0002,Learner 02,General Studies,Year 1,A,Botany,Final,92,100,85
+0003,Learner 03,General Studies,Year 1,A,Botany,Final,76,100,84
+0004,Learner 04,General Studies,Year 1,A,Botany,Final,52,100,87
+0005,Learner 05,General Studies,Year 1,A,Botany,Final,84,100,85
+0006,Learner 06,General Studies,Year 1,A,Botany,Final,58,100,77
+0007,Learner 07,General Studies,Year 1,A,Botany,Final,94,100,67
+0008,Learner 08,General Studies,Year 1,A,Botany,Final,87,100,91
+0009,Learner 09,General Studies,Year 1,A,Botany,Final,60,100,69
+0010,Learner 10,General Studies,Year 1,A,Botany,Final,81,100,83
+0011,Learner 11,General Studies,Year 1,A,Botany,Final,60,100,68
+0012,Learner 12,General Studies,Year 1,A,Botany,Final,63,100,99
+0013,Learner 13,General Studies,Year 1,A,Botany,Final,62,100,72
+0014,Learner 14,General Studies,Year 1,A,Botany,Final,86,100,81
+0015,Learner 15,General Studies,Year 1,A,Botany,Final,58,100,99
+0016,Learner 16,General Studies,Year 1,A,Botany,Final,73,100,77
+0017,Learner 17,General Studies,Year 1,A,Botany,Final,69,100,66
+0018,Learner 18,General Studies,Year 1,A,Botany,Final,73,100,77
+0019,Learner 19,General Studies,Year 1,A,Botany,Final,67,100,90
+0020,Learner 20,General Studies,Year 1,A,Botany,Final,94,100,92
+0021,Learner 21,General Studies,Year 1,A,Botany,Final,67,100,96
+0022,Learner 22,General Studies,Year 1,A,Botany,Final,70,100,77
+0023,Learner 23,General Studies,Year 1,A,Botany,Final,74,100,75
+0024,Learner 24,General Studies,Year 1,A,Botany,Final,87,100,99
+0025,Learner 25,General Studies,Year 1,A,Botany,Final,67,100,66
+0026,Learner 26,General Studies,Year 1,A,Botany,Final,54,100,68
+0027,Learner 27,General Studies,Year 1,A,Botany,Final,58,100,70
+0028,Learner 28,General Studies,Year 1,A,Botany,Final,91,100,75
+0029,Learner 29,General Studies,Year 1,A,Botany,Final,62,100,69
+0030,Learner 30,General Studies,Year 1,A,Botany,Final,68,100,78
+0031,Learner 31,General Studies,Year 1,B,Botany,Final,92,100,82
+0032,Learner 32,General Studies,Year 1,B,Botany,Final,65,100,73
+0033,Learner 33,General Studies,Year 1,B,Botany,Final,52,100,78
+0034,Learner 34,General Studies,Year 1,B,Botany,Final,51,100,83
+0035,Learner 35,General Studies,Year 1,B,Botany,Final,76,100,89
+0036,Learner 36,General Studies,Year 1,B,Botany,Final,52,100,92
+0037,Learner 37,General Studies,Year 1,B,Botany,Final,54,100,99
+0038,Learner 38,General Studies,Year 1,B,Botany,Final,88,100,69
+0039,Learner 39,General Studies,Year 1,B,Botany,Final,77,100,70
+0040,Learner 40,General Studies,Year 1,B,Botany,Final,92,100,85
+0041,Learner 41,General Studies,Year 1,B,Botany,Final,90,100,76
+0042,Learner 42,General Studies,Year 1,B,Botany,Final,57,100,78
+0043,Learner 43,General Studies,Year 1,B,Botany,Final,92,100,65
+0044,Learner 44,General Studies,Year 1,B,Botany,Final,91,100,73
+0045,Learner 45,General Studies,Year 1,B,Botany,Final,58,100,78
+0046,Learner 46,General Studies,Year 1,B,Botany,Final,63,100,77
+0047,Learner 47,General Studies,Year 1,B,Botany,Final,50,100,91
+0048,Learner 48,General Studies,Year 1,B,Botany,Final,84,100,68
+0049,Learner 49,General Studies,Year 1,B,Botany,Final,55,100,71
+0050,Learner 50,General Studies,Year 1,B,Botany,Final,66,100,76
+0051,Learner 51,General Studies,Year 1,B,Botany,Final,70,100,88
+0052,Learner 52,General Studies,Year 1,B,Botany,Final,59,100,99
+0053,Learner 53,General Studies,Year 1,B,Botany,Final,55,100,89
+0054,Learner 54,General Studies,Year 1,B,Botany,Final,66,100,84
+0055,Learner 55,General Studies,Year 1,B,Botany,Final,91,100,72
+0056,Learner 56,General Studies,Year 1,B,Botany,Final,52,100,66
+0057,Learner 57,General Studies,Year 1,B,Botany,Final,50,100,74
+0058,Learner 58,General Studies,Year 1,B,Botany,Final,63,100,66
+0059,Learner 59,General Studies,Year 1,B,Botany,Final,80,100,83
+0060,Learner 60,General Studies,Year 1,B,Botany,Final,72,100,85
+0001,Learner 01,General Studies,Year 1,A,Poetry,Final,73,100,84
+0002,Learner 02,General Studies,Year 1,A,Poetry,Final,66,100,77
+0003,Learner 03,General Studies,Year 1,A,Poetry,Final,80,100,74
+0004,Learner 04,General Studies,Year 1,A,Poetry,Final,77,100,73
+0005,Learner 05,General Studies,Year 1,A,Poetry,Final,52,100,91
+0006,Learner 06,General Studies,Year 1,A,Poetry,Final,80,100,79
+0007,Learner 07,General Studies,Year 1,A,Poetry,Final,58,100,95
+0008,Learner 08,General Studies,Year 1,A,Poetry,Final,61,100,75
+0009,Learner 09,General Studies,Year 1,A,Poetry,Final,50,100,73
+0010,Learner 10,General Studies,Year 1,A,Poetry,Final,53,100,91
+0011,Learner 11,General Studies,Year 1,A,Poetry,Final,68,100,82
+0012,Learner 12,General Studies,Year 1,A,Poetry,Final,61,100,66
+0013,Learner 13,General Studies,Year 1,A,Poetry,Final,92,100,89
+0014,Learner 14,General Studies,Year 1,A,Poetry,Final,89,100,93
+0015,Learner 15,General Studies,Year 1,A,Poetry,Final,60,100,92
+0016,Learner 16,General Studies,Year 1,A,Poetry,Final,56,100,94
+0017,Learner 17,General Studies,Year 1,A,Poetry,Final,62,100,78
+0018,Learner 18,General Studies,Year 1,A,Poetry,Final,65,100,84
+0019,Learner 19,General Studies,Year 1,A,Poetry,Final,59,100,96
+0020,Learner 20,General Studies,Year 1,A,Poetry,Final,79,100,82
+0021,Learner 21,General Studies,Year 1,A,Poetry,Final,57,100,90
+0022,Learner 22,General Studies,Year 1,A,Poetry,Final,58,100,77
+0023,Learner 23,General Studies,Year 1,A,Poetry,Final,83,100,77
+0024,Learner 24,General Studies,Year 1,A,Poetry,Final,60,100,68
+0025,Learner 25,General Studies,Year 1,A,Poetry,Final,78,100,72
+0026,Learner 26,General Studies,Year 1,A,Poetry,Final,66,100,70
+0027,Learner 27,General Studies,Year 1,A,Poetry,Final,82,100,95
+0028,Learner 28,General Studies,Year 1,A,Poetry,Final,94,100,67
+0029,Learner 29,General Studies,Year 1,A,Poetry,Final,57,100,79
+0030,Learner 30,General Studies,Year 1,A,Poetry,Final,69,100,73
+0031,Learner 31,General Studies,Year 1,B,Poetry,Final,58,100,74
+0032,Learner 32,General Studies,Year 1,B,Poetry,Final,52,100,69
+0033,Learner 33,General Studies,Year 1,B,Poetry,Final,62,100,74
+0034,Learner 34,General Studies,Year 1,B,Poetry,Final,62,100,68
+0035,Learner 35,General Studies,Year 1,B,Poetry,Final,58,100,70
+0036,Learner 36,General Studies,Year 1,B,Poetry,Final,83,100,73
+0037,Learner 37,General Studies,Year 1,B,Poetry,Final,58,100,81
+0038,Learner 38,General Studies,Year 1,B,Poetry,Final,94,100,77
+0039,Learner 39,General Studies,Year 1,B,Poetry,Final,78,100,69
+0040,Learner 40,General Studies,Year 1,B,Poetry,Final,94,100,86
+0041,Learner 41,General Studies,Year 1,B,Poetry,Final,54,100,100
+0042,Learner 42,General Studies,Year 1,B,Poetry,Final,67,100,92
+0043,Learner 43,General Studies,Year 1,B,Poetry,Final,86,100,74
+0044,Learner 44,General Studies,Year 1,B,Poetry,Final,72,100,79
+0045,Learner 45,General Studies,Year 1,B,Poetry,Final,60,100,89
+0046,Learner 46,General Studies,Year 1,B,Poetry,Final,50,100,72
+0047,Learner 47,General Studies,Year 1,B,Poetry,Final,55,100,82
+0048,Learner 48,General Studies,Year 1,B,Poetry,Final,82,100,75
+0049,Learner 49,General Studies,Year 1,B,Poetry,Final,68,100,75
+0050,Learner 50,General Studies,Year 1,B,Poetry,Final,50,100,79
+0051,Learner 51,General Studies,Year 1,B,Poetry,Final,53,100,68
+0052,Learner 52,General Studies,Year 1,B,Poetry,Final,87,100,72
+0053,Learner 53,General Studies,Year 1,B,Poetry,Final,90,100,69
+0054,Learner 54,General Studies,Year 1,B,Poetry,Final,70,100,71
+0055,Learner 55,General Studies,Year 1,B,Poetry,Final,74,100,67
+0056,Learner 56,General Studies,Year 1,B,Poetry,Final,79,100,74
+0057,Learner 57,General Studies,Year 1,B,Poetry,Final,86,100,73
+0058,Learner 58,General Studies,Year 1,B,Poetry,Final,61,100,75
+0059,Learner 59,General Studies,Year 1,B,Poetry,Final,53,100,100
+0060,Learner 60,General Studies,Year 1,B,Poetry,Final,71,100,76
+0001,Learner 01,General Studies,Year 1,A,Geography,Final,65,100,73
+0002,Learner 02,General Studies,Year 1,A,Geography,Final,65,100,70
+0003,Learner 03,General Studies,Year 1,A,Geography,Final,52,100,71
+0004,Learner 04,General Studies,Year 1,A,Geography,Final,81,100,89
+0005,Learner 05,General Studies,Year 1,A,Geography,Final,93,100,98
+0006,Learner 06,General Studies,Year 1,A,Geography,Final,70,100,96
+0007,Learner 07,General Studies,Year 1,A,Geography,Final,65,100,84
+0008,Learner 08,General Studies,Year 1,A,Geography,Final,81,100,94
+0009,Learner 09,General Studies,Year 1,A,Geography,Final,77,100,95
+0010,Learner 10,General Studies,Year 1,A,Geography,Final,68,100,95
+0011,Learner 11,General Studies,Year 1,A,Geography,Final,95,100,83
+0012,Learner 12,General Studies,Year 1,A,Geography,Final,58,100,76
+0013,Learner 13,General Studies,Year 1,A,Geography,Final,56,100,88
+0014,Learner 14,General Studies,Year 1,A,Geography,Final,81,100,91
+0015,Learner 15,General Studies,Year 1,A,Geography,Final,95,100,75
+0016,Learner 16,General Studies,Year 1,A,Geography,Final,52,100,96
+0017,Learner 17,General Studies,Year 1,A,Geography,Final,77,100,67
+0018,Learner 18,General Studies,Year 1,A,Geography,Final,50,100,94
+0019,Learner 19,General Studies,Year 1,A,Geography,Final,80,100,83
+0020,Learner 20,General Studies,Year 1,A,Geography,Final,65,100,76
+0021,Learner 21,General Studies,Year 1,A,Geography,Final,93,100,100
+0022,Learner 22,General Studies,Year 1,A,Geography,Final,72,100,77
+0023,Learner 23,General Studies,Year 1,A,Geography,Final,56,100,74
+0024,Learner 24,General Studies,Year 1,A,Geography,Final,79,100,96
+0025,Learner 25,General Studies,Year 1,A,Geography,Final,55,100,89
+0026,Learner 26,General Studies,Year 1,A,Geography,Final,79,100,68
+0027,Learner 27,General Studies,Year 1,A,Geography,Final,92,100,83
+0028,Learner 28,General Studies,Year 1,A,Geography,Final,57,100,73
+0029,Learner 29,General Studies,Year 1,A,Geography,Final,52,100,84
+0030,Learner 30,General Studies,Year 1,A,Geography,Final,89,100,65
+0031,Learner 31,General Studies,Year 1,B,Geography,Final,93,100,75
+0032,Learner 32,General Studies,Year 1,B,Geography,Final,78,100,78
+0033,Learner 33,General Studies,Year 1,B,Geography,Final,73,100,99
+0034,Learner 34,General Studies,Year 1,B,Geography,Final,61,100,88
+0035,Learner 35,General Studies,Year 1,B,Geography,Final,70,100,77
+0036,Learner 36,General Studies,Year 1,B,Geography,Final,85,100,83
+0037,Learner 37,General Studies,Year 1,B,Geography,Final,56,100,89
+0038,Learner 38,General Studies,Year 1,B,Geography,Final,65,100,97
+0039,Learner 39,General Studies,Year 1,B,Geography,Final,67,100,82
+0040,Learner 40,General Studies,Year 1,B,Geography,Final,59,100,99
+0041,Learner 41,General Studies,Year 1,B,Geography,Final,93,100,77
+0042,Learner 42,General Studies,Year 1,B,Geography,Final,77,100,75
+0043,Learner 43,General Studies,Year 1,B,Geography,Final,89,100,71
+0044,Learner 44,General Studies,Year 1,B,Geography,Final,62,100,84
+0045,Learner 45,General Studies,Year 1,B,Geography,Final,74,100,80
+0046,Learner 46,General Studies,Year 1,B,Geography,Final,74,100,79
+0047,Learner 47,General Studies,Year 1,B,Geography,Final,54,100,69
+0048,Learner 48,General Studies,Year 1,B,Geography,Final,76,100,99
+0049,Learner 49,General Studies,Year 1,B,Geography,Final,59,100,91
+0050,Learner 50,General Studies,Year 1,B,Geography,Final,78,100,73
+0051,Learner 51,General Studies,Year 1,B,Geography,Final,72,100,81
+0052,Learner 52,General Studies,Year 1,B,Geography,Final,95,100,100
+0053,Learner 53,General Studies,Year 1,B,Geography,Final,89,100,89
+0054,Learner 54,General Studies,Year 1,B,Geography,Final,72,100,68
+0055,Learner 55,General Studies,Year 1,B,Geography,Final,89,100,87
+0056,Learner 56,General Studies,Year 1,B,Geography,Final,91,100,82
+0057,Learner 57,General Studies,Year 1,B,Geography,Final,57,100,80
+0058,Learner 58,General Studies,Year 1,B,Geography,Final,64,100,67
+0059,Learner 59,General Studies,Year 1,B,Geography,Final,89,100,83
+0060,Learner 60,General Studies,Year 1,B,Geography,Final,82,100,92
+0001,Learner 01,General Studies,Year 1,A,Robotics,Final,77,100,99
+0002,Learner 02,General Studies,Year 1,A,Robotics,Final,74,100,67
+0003,Learner 03,General Studies,Year 1,A,Robotics,Final,81,100,81
+0004,Learner 04,General Studies,Year 1,A,Robotics,Final,72,100,95
+0005,Learner 05,General Studies,Year 1,A,Robotics,Final,53,100,84
+0006,Learner 06,General Studies,Year 1,A,Robotics,Final,61,100,82
+0007,Learner 07,General Studies,Year 1,A,Robotics,Final,59,100,83
+0008,Learner 08,General Studies,Year 1,A,Robotics,Final,85,100,77
+0009,Learner 09,General Studies,Year 1,A,Robotics,Final,65,100,73
+0010,Learner 10,General Studies,Year 1,A,Robotics,Final,64,100,69
+0011,Learner 11,General Studies,Year 1,A,Robotics,Final,73,100,69
+0012,Learner 12,General Studies,Year 1,A,Robotics,Final,73,100,77
+0013,Learner 13,General Studies,Year 1,A,Robotics,Final,58,100,67
+0014,Learner 14,General Studies,Year 1,A,Robotics,Final,71,100,90
+0015,Learner 15,General Studies,Year 1,A,Robotics,Final,56,100,93
+0016,Learner 16,General Studies,Year 1,A,Robotics,Final,91,100,80
+0017,Learner 17,General Studies,Year 1,A,Robotics,Final,82,100,66
+0018,Learner 18,General Studies,Year 1,A,Robotics,Final,57,100,84
+0019,Learner 19,General Studies,Year 1,A,Robotics,Final,62,100,87
+0020,Learner 20,General Studies,Year 1,A,Robotics,Final,87,100,98
+0021,Learner 21,General Studies,Year 1,A,Robotics,Final,95,100,75
+0022,Learner 22,General Studies,Year 1,A,Robotics,Final,55,100,97
+0023,Learner 23,General Studies,Year 1,A,Robotics,Final,72,100,79
+0024,Learner 24,General Studies,Year 1,A,Robotics,Final,92,100,97
+0025,Learner 25,General Studies,Year 1,A,Robotics,Final,55,100,74
+0026,Learner 26,General Studies,Year 1,A,Robotics,Final,72,100,72
+0027,Learner 27,General Studies,Year 1,A,Robotics,Final,52,100,90
+0028,Learner 28,General Studies,Year 1,A,Robotics,Final,80,100,99
+0029,Learner 29,General Studies,Year 1,A,Robotics,Final,50,100,74
+0030,Learner 30,General Studies,Year 1,A,Robotics,Final,67,100,70
+0031,Learner 31,General Studies,Year 1,B,Robotics,Final,95,100,68
+0032,Learner 32,General Studies,Year 1,B,Robotics,Final,93,100,72
+0033,Learner 33,General Studies,Year 1,B,Robotics,Final,88,100,81
+0034,Learner 34,General Studies,Year 1,B,Robotics,Final,55,100,81
+0035,Learner 35,General Studies,Year 1,B,Robotics,Final,56,100,72
+0036,Learner 36,General Studies,Year 1,B,Robotics,Final,83,100,83
+0037,Learner 37,General Studies,Year 1,B,Robotics,Final,86,100,66
+0038,Learner 38,General Studies,Year 1,B,Robotics,Final,83,100,91
+0039,Learner 39,General Studies,Year 1,B,Robotics,Final,84,100,99
+0040,Learner 40,General Studies,Year 1,B,Robotics,Final,69,100,75
+0041,Learner 41,General Studies,Year 1,B,Robotics,Final,92,100,95
+0042,Learner 42,General Studies,Year 1,B,Robotics,Final,57,100,99
+0043,Learner 43,General Studies,Year 1,B,Robotics,Final,74,100,66
+0044,Learner 44,General Studies,Year 1,B,Robotics,Final,73,100,92
+0045,Learner 45,General Studies,Year 1,B,Robotics,Final,91,100,65
+0046,Learner 46,General Studies,Year 1,B,Robotics,Final,76,100,100
+0047,Learner 47,General Studies,Year 1,B,Robotics,Final,76,100,90
+0048,Learner 48,General Studies,Year 1,B,Robotics,Final,82,100,72
+0049,Learner 49,General Studies,Year 1,B,Robotics,Final,54,100,97
+0050,Learner 50,General Studies,Year 1,B,Robotics,Final,92,100,71
+0051,Learner 51,General Studies,Year 1,B,Robotics,Final,62,100,80
+0052,Learner 52,General Studies,Year 1,B,Robotics,Final,85,100,94
+0053,Learner 53,General Studies,Year 1,B,Robotics,Final,66,100,95
+0054,Learner 54,General Studies,Year 1,B,Robotics,Final,54,100,93
+0055,Learner 55,General Studies,Year 1,B,Robotics,Final,65,100,88
+0056,Learner 56,General Studies,Year 1,B,Robotics,Final,74,100,67
+0057,Learner 57,General Studies,Year 1,B,Robotics,Final,90,100,79
+0058,Learner 58,General Studies,Year 1,B,Robotics,Final,89,100,95
+0059,Learner 59,General Studies,Year 1,B,Robotics,Final,82,100,85
+0060,Learner 60,General Studies,Year 1,B,Robotics,Final,87,100,79
+0007,Learner 07,General Studies,Year 1,A,Algebra,Quiz 1,74,100,92
+0008,Learner 08,General Studies,Year 1,A,Algebra,Quiz 1,35,100,74
