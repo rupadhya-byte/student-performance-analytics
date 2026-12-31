@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Faculty sign in | Student Tracker</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/login.css">
+  <script src="/static/login.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M6 25V15m10 10V6m10 19V11"/></svg>Student Tracker</div>
+    <h1>Faculty sign in</h1>
+    <form id="signin" method="post" action="/auth/login">
+      <label for="username">Email or username</label>
+      <input id="username" name="username" autocomplete="username" required maxlength="128" autocapitalize="none" spellcheck="false">
+      <label for="password">Password</label>
+      <div class="password">
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button type="button" id="show" aria-controls="password" aria-label="Show password">Show</button>
+      </div>
+      <p role="alert" id="feedback"></p>
+      <button id="submit" type="submit">Sign in</button>
+    </form>
+  </main>
+</body>
+</html>

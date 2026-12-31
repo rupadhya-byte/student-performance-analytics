@@ -1,0 +1,20 @@
+.findings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:14px;margin:16px 0}
+.findings article{background:#f5f9fc;border-left:3px solid #09887e;padding:14px;border-radius:6px;overflow-wrap:anywhere}
+.findings p{margin:6px 0}
+#paper{display:grid;gap:16px;min-width:0;overflow-wrap:anywhere}
+#paper figure{margin:0}
+#paper img{display:block;width:100%;max-height:660px;object-fit:contain}
+#paper td{white-space:pre-wrap;overflow-wrap:anywhere;min-width:95px;max-width:340px}
+@media print{
+  @page{size:landscape;margin:12mm}
+  body:has(#paper){padding:0;background:white;font-size:10pt;print-color-adjust:exact}
+  body:has(#paper) :is(header,#shade,#sidebar,#heading,#scope,.health,.no-print,#view>.panel,.chart-summary){display:none!important}
+  body:has(#paper) :is(main,#view,#paper,.sheet,.findings,.panel){display:block;width:auto;max-width:none;max-height:none;overflow:visible;margin:0;padding:0;border:0;box-shadow:none}
+  #paper .panel{margin-bottom:14pt!important}
+  #paper table{width:100%;table-layout:fixed;font-size:9pt;min-width:0}
+  #paper :is(td,th){position:static;white-space:pre-wrap;overflow-wrap:anywhere;padding:4pt;min-width:0}
+  #paper :is(tr,.chart,figure,article){break-inside:avoid}
+  #paper :is(h2,h3){break-after:avoid}
+  #paper img{max-height:145mm}
+  #paper canvas{max-width:100%}
+}

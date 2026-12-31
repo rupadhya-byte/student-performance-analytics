@@ -1,0 +1,11 @@
+body { margin: 0; display: grid; grid-template-columns: 16rem 1fr; min-height: 100vh; font: 1rem/1.5 system-ui; color: #102443; }
+aside { background: #102443; color: white; padding: 2rem; font-size: 1.35rem; font-weight: 700; }
+main { padding: clamp(2rem, 7vw, 7rem); }
+small { color: #08766c; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: .5rem 0; }
+button { background: #1658cb; color: white; border: none; border-radius: .5rem; padding: .7rem 1.25rem; font: inherit; cursor: pointer; }
+button:disabled { opacity: .6; }
+@media (max-width: 700px) {
+  body { display: block; }
+  aside { padding: 1rem 2rem; }
+}

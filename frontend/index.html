@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Tracker | Overview</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/workspace.css">
+  <link rel="stylesheet" href="/static/reports.css">
+  <script src="/static/session.js"></script>
+  <script defer src="/chart.js"></script>
+  <script defer src="/static/check.js"></script>
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <aside id="sidebar"></aside>
+  <main>
+    <div id="heading"></div>
+    <div id="scope"></div>
+    <div id="view" aria-live="polite"></div>
+    <details class="health"><summary>Connection check</summary>
+      <p id="result" role="status">Checking services…</p>
+      <button type="button" id="retryHealth">Check again</button>
+    </details>
+  </main>
+</body>
+</html>

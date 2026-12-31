@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Tracker | Upload Dataset</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/upload.css">
+  <link rel="stylesheet" href="/static/workspace.css">
+  <script src="/static/session.js"></script>
+  <script type="module" src="/static/intake-page.js"></script>
+  <script defer src="/static/upload.js"></script>
+</head>
+<body>
+<aside id="sidebar"></aside>
+<main>
+  <p role="status" id="message"></p>
+  <div id="uploadPane">
+  <h1 id="start">Upload Dataset</h1>
+  <p>Use fictional or anonymized records. One result per student, subject and period. Arrange periods in chronological order of first appearance.</p>
+  <p>Fictional samples · Clean <a href="/samples/clean.csv">CSV</a> / <a href="/samples/clean.xlsx">XLSX</a>
+  · Imperfect <a href="/samples/imperfect.csv">CSV</a> / <a href="/samples/imperfect.xlsx">XLSX</a></p>
+  <label id="drop">Drop a CSV or XLSX file here, or choose a file
+    <input id="file" type="file" accept=".csv,.xlsx">
+    <span>5 MiB · 10,000 rows · One worksheet</span>
+  </label>
+  <section id="mapping" hidden>
+    <h2 id="title"></h2><div class="scroll" id="preview"></div>
+    <h2>Map columns</h2>
+    <p>* Required column. For unmapped metadata, enter the value to apply to every row. Attendance may remain blank. Use numeric percentages from 0 to 100.</p>
+    <div id="fields"></div>
+    <button id="import">Confirm mapping &amp; import originals</button>
+  </section>
+  </div>
+  <div id="qualityPane">
+  <h1 id="quality">Data Quality</h1>
+  <p>Choose an original dataset to review flagged results, compare revisions or export a cleaned CSV.</p>
+  <p id="noSources" hidden>No datasets yet. <a href="/upload">Upload a dataset</a> to begin.</p>
+  <label>Saved originals <select id="datasets"></select></label>
+  <div id="exports"></div>
+  <section id="review" hidden>
+    <label>Compare with originals <select id="revision"></select></label>
+    <p id="summary"></p>
+    <p>Changing dataset or revision replaces unsaved edits. Edit only verified values. Clear an invalid mark or attendance value if unknown to keep it missing. For repeated results, check the source and exclude only the extra row. A warning alone never removes a result.</p>
+    <p>Red issues block saving. Teal warnings allow retention. IQR checks compare scores and attendance within each department, class, subject and period.</p>
+    <label>Show <select id="filter"><option value="issues">Issues and edits</option><option value="all">All rows</option></select></label>
+    <button id="prev">Previous</button> <span id="page"></span> <button id="next">Next</button>
+    <div id="comparison" class="scroll"></div>
+    <p>Original mapped values and defaults appear above the proposed inputs. Exclusions affect only this revision.</p>
+    <button id="check">Check proposed changes</button>
+    <button id="save" disabled>Approve &amp; save revision</button>
+  </section>
+  </div>
+</main>
+</body>
+</html>
