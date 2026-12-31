@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "chart.js": "4.6.4",
+    "swagger-ui-dist": "5.36.0"
+  }
+}
